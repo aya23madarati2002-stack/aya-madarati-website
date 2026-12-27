@@ -1,21 +1,24 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Aya Madarati</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-{% extends "base.html" %}
+    <header class="header">
+        <a href="index.html" class="logo">AYA MADARATI</a>
+        <nav class="navigation">
+            <a href="leistungen.html">Leistungen</a>
+            <a href="vorgehensweise.html">Vorgehensweise</a>
+            <a href="ueber-mich.html">Über mich</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
 
-{% block title %}
-Kontakt | Aya Madarati
-{% endblock %}
-
-{% block content %}
-
-{% with messages = get_flashed_messages(with_categories=true) %}
-    {% if messages %}
-        {% for category, message in messages %}
-            <div class="flash-message {{ category }}">
-                {{ message }}
-            </div>
-        {% endfor %}
-    {% endif %}
-{% endwith %}
+    <main>
 
 <section class="page-hero">
 
@@ -42,7 +45,7 @@ Kontakt | Aya Madarati
         </p>
     </div>
 
-    <form class="contact-form" method="POST" action="{{ url_for('kontakt') }}">
+    <form class="contact-form" method="POST" action="https://formspree.io/f/mrpkrvwp">
 
         <div class="form-group">
             <label for="name">Name</label>
@@ -60,7 +63,7 @@ Kontakt | Aya Madarati
     <input
         type="text"
         id="website"
-        name="website"
+        name="_gotcha"
         tabindex="-1"
         autocomplete="off"
     >
@@ -106,4 +109,29 @@ Kontakt | Aya Madarati
 
 </section>
 
-{% endblock %}
+    </main>
+
+
+<footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">AYA MADARATI</a>
+                <p>Business Consulting & Digital Solutions</p>
+            </div>
+            <div class="footer-navigation">
+                <a href="leistungen.html">Leistungen</a>
+                <a href="vorgehensweise.html">Vorgehensweise</a>
+                <a href="ueber-mich.html">Über mich</a>
+                <a href="kontakt.html">Kontakt</a>
+                <a href="datenschutz.html">Datenschutz</a>
+                <a href="impressum.html">Impressum</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Aya Madarati. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
