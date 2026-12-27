@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Aya Madarati | Business Consulting & Digital Solutions{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="{{ url_for('index') }}" class="logo">AYA MADARATI</a>
+
+        <nav class="navigation">
+            <a href="{{ url_for('leistungen') }}">Leistungen</a>
+            <a href="{{ url_for('vorgehensweise') }}">Vorgehensweise</a>
+            <a href="{{ url_for('ueber_mich') }}">Über mich</a>
+            <a href="{{ url_for('kontakt') }}">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+        <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="{{ url_for('index') }}" class="logo">
+                    AYA MADARATI
+                </a>
+
+                <p>
+                    Business Consulting & Digital Solutions
+                </p>
+            </div>
+
+            <div class="footer-navigation">
+                <a href="{{ url_for('leistungen') }}">Leistungen</a>
+                <a href="{{ url_for('vorgehensweise') }}">Vorgehensweise</a>
+                <a href="{{ url_for('ueber_mich') }}">Über mich</a>
+                <a href="{{ url_for('kontakt') }}">Kontakt</a>
+                <a href="{{ url_for('datenschutz') }}">Datenschutz</a>
+                <a href="{{ url_for('impressum') }}">Impressum</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Aya Madarati. Alle Rechte vorbehalten.</p>
+        </div>
+
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
