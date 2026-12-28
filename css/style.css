@@ -602,3 +602,14 @@ h1 {
     position: absolute;
     left: -9999px;
 }
+
+/* AI CHAT */
+.chat-toggle { position: fixed; right: 20px; bottom: 20px; z-index: 20; padding: 12px 20px; border: 1px solid #fff; background: #17243A; color: #fff; cursor: pointer; }
+.chat-box { position: fixed; right: 20px; bottom: 80px; z-index: 20; width: min(360px, calc(100vw - 40px)); background: #fff; border: 1px solid #C9C6BD; }
+.chat-box[hidden] { display: none; }
+.chat-log { height: min(320px, 50vh); overflow-y: auto; padding: 14px; }
+.chat-log p { margin-bottom: 10px; }
+.chat-log .me { text-align: right; font-weight: 600; }
+.chat-box form { display: flex; border-top: 1px solid #C9C6BD; }
+.chat-box input { flex: 1; min-width: 0; border: 0; padding: 12px; }
+.chat-box form button { border: 0; background: #17243A; color: #fff; padding: 0 14px; cursor: pointer; }
